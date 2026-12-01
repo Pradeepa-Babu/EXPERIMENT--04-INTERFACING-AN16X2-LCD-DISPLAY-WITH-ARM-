@@ -417,7 +417,8 @@ void assert_failed(uint8_t *file, uint32_t line)
 
 <img width="1338" height="867" alt="image" src="https://github.com/user-attachments/assets/c77003c6-ac4e-43ac-862d-c2a554ca480f" />
 
-<img width="1920" height="1080" alt="Screenshot 2026-11-06 143847" src="https://github.com/user-attachments/assets/da39d546-cadf-4932-b44a-b99ea9aab0ed" />
+<img width="1216" height="657" alt="image" src="https://github.com/user-attachments/assets/c4c89383-44ad-4190-ba6c-9d6fbe348a82" />
+
 
  
  
